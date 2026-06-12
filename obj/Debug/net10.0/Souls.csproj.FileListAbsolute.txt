@@ -1,0 +1,14 @@
+C:\Users\Miki\RiderProjects\Souls\Souls\bin\Debug\net10.0\Souls.exe
+C:\Users\Miki\RiderProjects\Souls\Souls\bin\Debug\net10.0\Souls.deps.json
+C:\Users\Miki\RiderProjects\Souls\Souls\bin\Debug\net10.0\Souls.runtimeconfig.json
+C:\Users\Miki\RiderProjects\Souls\Souls\bin\Debug\net10.0\Souls.dll
+C:\Users\Miki\RiderProjects\Souls\Souls\bin\Debug\net10.0\Souls.pdb
+C:\Users\Miki\RiderProjects\Souls\Souls\obj\Debug\net10.0\Souls.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Miki\RiderProjects\Souls\Souls\obj\Debug\net10.0\Souls.AssemblyInfoInputs.cache
+C:\Users\Miki\RiderProjects\Souls\Souls\obj\Debug\net10.0\Souls.AssemblyInfo.cs
+C:\Users\Miki\RiderProjects\Souls\Souls\obj\Debug\net10.0\Souls.csproj.CoreCompileInputs.cache
+C:\Users\Miki\RiderProjects\Souls\Souls\obj\Debug\net10.0\Souls.dll
+C:\Users\Miki\RiderProjects\Souls\Souls\obj\Debug\net10.0\refint\Souls.dll
+C:\Users\Miki\RiderProjects\Souls\Souls\obj\Debug\net10.0\Souls.pdb
+C:\Users\Miki\RiderProjects\Souls\Souls\obj\Debug\net10.0\Souls.genruntimeconfig.cache
+C:\Users\Miki\RiderProjects\Souls\Souls\obj\Debug\net10.0\ref\Souls.dll
